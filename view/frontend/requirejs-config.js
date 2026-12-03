@@ -6,7 +6,7 @@
 let config = {
   map: {
     '*': {
-      'payfurljs': 'https://assets.payfurl.com/v4.12.0/js/payfurl.js',
+      'payfurljs': 'https://assets.payfurl.com/v4.13.0/js/payfurl.js',
     },
   },
 };
