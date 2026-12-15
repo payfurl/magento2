@@ -8,6 +8,13 @@ release notes.
 
 ## [Unreleased]
 
+## [2.2.3] - 2026-12-15
+
+### Changed
+
+- Browser SDK updated from v4.13.2 to v4.13.3
+  ([SDK changelog](https://docs.payfurl.com/client_sdk/changelog)).
+
 ## [2.2.2] - 2026-12-10
 
 ### Changed
@@ -159,7 +166,8 @@ release notes.
 Versions 1.0.5 to 1.4.3 (July 2023 to February 2025) are listed with their tags on
 [GitHub](https://github.com/payfurl/magento2/tags).
 
-[Unreleased]: https://github.com/payfurl/magento2/compare/v2.2.2...HEAD
+[Unreleased]: https://github.com/payfurl/magento2/compare/v2.2.3...HEAD
+[2.2.3]: https://github.com/payfurl/magento2/compare/v2.2.2...v2.2.3
 [2.2.2]: https://github.com/payfurl/magento2/compare/v2.2.1...v2.2.2
 [2.2.1]: https://github.com/payfurl/magento2/compare/v2.2.0...v2.2.1
 [2.1.8]: https://github.com/payfurl/magento2/compare/v2.1.7...v2.1.8
